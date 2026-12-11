@@ -1,15 +1,11 @@
 import ecoHero from "@/assets/eco-hero.png";
 import lianHero from "@/assets/lian-hero.png";
 import catglobalHero from "@/assets/catglobal-hero.png";
-import vikHero from "@/assets/vik-hero.png";
-import gtHero from "@/assets/gt-hero.png";
 import urhuHero from "@/assets/urhu-hero.png";
-import honHero from "@/assets/hon-hero.png";
 import thmHero from "@/assets/thm-hero.png";
 import zunanyaHero from "@/assets/zunanya-hero.png";
 import swanilitaHero from "@/assets/swanilita-hero.png";
 import maybeenHero from "@/assets/maybeen-hero.png";
-import handygidiHero from "@/assets/handygidi-hero.png";
 import micdebHero from "@/assets/micdeb-hero.png";
 import joyaboHero from "@/assets/joyabo-hero.png";
 import woodCoffiePreview from "@/assets/portfolio-sites/wood-coffie-hero.jpg";
@@ -133,56 +129,6 @@ const ALL_PROJECTS = [
     services: ["Brand Strategy", "Web Design", "CMS Integration", "Performance Optimisation"],
   },
   {
-    id: 4,
-    type: "web" as const,
-    slug: "viktrotech",
-    title: "Viktrotech",
-    category: "Waste Management",
-    image: vikHero,
-    link: "https://www.viktrotech.com/",
-    description: "Nigeria's premier bio-sewage and waste management company delivering innovative biological sewer treatment systems for homes and businesses.",
-    fullDescription:
-      "Viktrotech needed a digital presence that clearly communicated their specialized expertise in bio-sewage systems to a broad audience  from homeowners to commercial developers and NGOs. We built a platform that positions them as Nigeria's leading waste management innovator, showcasing their unique ability to design and install biological sewer treatment systems in both dry and waterlogged areas.",
-    tags: ["Waste Management", "Bio-Sewage", "Environmental Solutions"],
-    challenge:
-      "Translating a highly technical and niche service  biological sewage treatment systems  into a compelling digital experience that resonates with both individual homeowners and large commercial clients, while building trust in an industry where credibility is everything.",
-    solution:
-      "We structured the site around the environments Viktrotech serves  domestic, commercial, waterlogged, and dry areas  making it easy for any visitor to immediately see themselves in the solution. Clean visual storytelling and outcome-focused copy replaced technical jargon, highlighting environmental impact and reliability.",
-    results: [
-      "Launched January 2026  commercial enquiries coming in within the first weeks",
-      "Early visitor data shows strong time-on-site from target audiences",
-      "Key service pages already gaining traction in search results",
-    ],
-    year: "2026",
-    duration: "4 weeks",
-    services: ["Web Design", "Content Strategy", "SEO"],
-  },
-  {
-    id: 5,
-    type: "web" as const,
-    slug: "gt-green-petrochemical",
-    title: "GT Green Petrochemical",
-    category: "Corporate Website",
-    image: gtHero,
-    link: "https://www.gtgreenpetrochemical.com.ng/",
-    description: "Professional petrochemical company website showcasing industry leadership and sustainability.",
-    fullDescription:
-      "GT Green Petrochemical operates in one of Nigeria's most competitive industries. We built a website that positioned them as a modern, sustainability-focused leader  moving away from the typically dated aesthetic of the sector toward a clean, confident digital identity that appeals to international partners and investors.",
-    tags: ["Corporate", "Industrial", "Sustainability"],
-    challenge:
-      "The petrochemical industry has a reputation for outdated web presence. The client wanted to stand out while still appearing credible and established to large institutional partners.",
-    solution:
-      "We combined authoritative typography with clean, data-driven layouts and subtle green accents that nod to sustainability without feeling greenwashed. The investor relations section was built with a clear information hierarchy.",
-    results: [
-      "Launched January 2026 already generating interest from international partners",
-      "Brand perception noticeably elevated since the relaunch",
-      "Site passing Core Web Vitals with green scores from day one",
-    ],
-    year: "2026",
-    duration: "5 weeks",
-    services: ["Brand Positioning", "Web Design", "Content Writing", "Technical SEO"],
-  },
-  {
     id: 6,
     type: "web" as const,
     slug: "uruhu-solutions",
@@ -206,30 +152,6 @@ const ALL_PROJECTS = [
     year: "2026",
     duration: "4 weeks",
     services: ["UX Strategy", "Web Design", "Copywriting", "Analytics Setup"],
-  },
-  {
-    id: 7,
-    type: "web" as const,
-    slug: "honters-cruise",
-    title: "Honters Cruise",
-    category: "E-Commerce",
-    image: honHero,
-    link: "https://www.honterscruise.com.ng/",
-    description: "Premium cruise booking platform with seamless reservation system and travel packages.",
-    fullDescription:
-      "Honters Cruise is a premium travel brand offering curated cruise packages and travel experiences. We built a booking-first platform that makes discovering and reserving dream vacations as pleasurable as the trips themselves immersive visuals, clear package structures, and a streamlined reservation flow.",
-    tags: ["Travel", "Booking System", "E-Commerce"],
-    challenge:
-      "Travel is an aspiration-driven purchase. The site needed to inspire and sell simultaneously  creating emotional desire while also handling the practical complexity of a multi-variable booking system.",
-    solution:
-      "We led with cinematic imagery and destination storytelling, then transitioned into a clean booking funnel that reduces friction at each step.",
-    results: [
-      "Customers moving from browsing to booking faster than anticipated",
-      "Support queries minimal post-launch thanks to clear self-service information",
-    ],
-    year: "2026",
-    duration: "5 weeks",
-    services: ["Booking System"],
   },
   {
     id: 8,
@@ -328,30 +250,6 @@ const ALL_PROJECTS = [
     year: "2026",
     duration: "5 weeks",
     services: ["Product Design", "Manufacturing", "Web Design", "Customer Support"],
-  },
-  {
-    id: 12,
-    type: "web" as const,
-    slug: "handygidi-training-centre",
-    title: "HandyGidi Training Centre",
-    category: "Education & Training",
-    image: handygidiHero,
-    link: "https://handygiditrainingcentre.com",
-    description: "Abuja's practical digital & business skills academy offering hands-on training for career development.",
-    fullDescription:
-      "HandyGidi Training Centre is Abuja's leading hands-on digital and business skills academy, dedicated to equipping individuals with practical, job-ready skills. They offer a diverse range of courses including Computer Appreciation, AI & Data Analysis, Social Media Management, Graphic Design, Web Design, and Digital Marketing. The center focuses on transforming learners through practical application and real-world experience, ensuring high employability.",
-    tags: ["Education", "Training", "Digital Skills", "Business Skills", "Abuja"],
-    challenge:
-      "To effectively showcase a broad range of practical courses and attract students seeking career-oriented digital and business skills training in a competitive market.",
-    solution:
-      "Designed an engaging and informative website that highlights their diverse course offerings, success stories, and unique teaching methodology. Integrated clear calls-to-action for course exploration and enrollment, along with student testimonials.",
-    results: [
-      "Increased student inquiries and enrollments across various digital and business skill courses.",
-      "Established a strong online presence as a reputable training center in Abuja.",
-    ],
-    year: "2026",
-    duration: "4 weeks",
-    services: ["Web Design", "Content Strategy", "Course Management System Integration", "UI/UX Design"],
   },
   {
     id: 13,
@@ -795,8 +693,6 @@ const ALL_PROJECTS = [
   },
 ];
 
-const REMOVED_PUBLIC_PROJECTS = new Set(["viktrotech", "handygidi-training-centre", "honters-cruise", "gt-green-petrochemical"]);
-
 type SafeCopy = {
   category: string;
   description: string;
@@ -1030,7 +926,5 @@ const safeCopyFor = (project: (typeof ALL_PROJECTS)[number]): SafeCopy => {
   };
 };
 
-export const projects = ALL_PROJECTS
-  .filter((project) => !REMOVED_PUBLIC_PROJECTS.has(project.slug))
-  .map((project) => ({ ...project, ...safeCopyFor(project) }));
+export const projects = ALL_PROJECTS.map((project) => ({ ...project, ...safeCopyFor(project) }));
 export type Project = (typeof projects)[number];
